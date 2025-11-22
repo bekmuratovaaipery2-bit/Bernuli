@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style1.css') }}">
+    <title>Онлайн калькулятор Бернулли</title>
+</head>
+<body>
+
+<center><h1>Онлайн калькулятор Бернулли</h1></center>
+
+<!-- Форма №1 -->
+<form action="/calculate1" method="post">
+
+    <h3>Форма 1</h3>
+
+    <!-- 1. Количество продуктов -->
+    <label for="num1">Количество продуктов:</label>
+    <input type="number" id="num1" name="num1" required>
+
+    <br><br>
+
+    <!-- 2. Вероятность успеха -->
+    <label for="prob1">Вероятность успеха (0–1):</label>
+    <input type="number" id="prob1" name="prob1" step="0.01" min="0" max="1" required>
+
+    <br><br>
+
+    <button type="submit">Рассчитать (форма 1)</button>
+</form>
+
+
+<hr>
+
+
+<!-- Форма №2 -->
+<form action="/calculate2" method="post">
+
+    <h3>Форма 2</h3>
+
+    <!-- 1. Вероятность успеха -->
+    <label for="prob2">Вероятность успеха (0–1):</label>
+    <input type="number" id="prob2" name="prob2" step="0.01" min="0" max="1" required>
+
+    <br><br>
+
+    <!-- 2. Количество продуктов -->
+    <label for="num2">Количество продуктов:</label>
+    <input type="number" id="num2" name="num2" required>
+
+    <br><br>
+
+    <button type="submit">Рассчитать (форма 2)</button>
+</form>
+
+</body>
+</html>

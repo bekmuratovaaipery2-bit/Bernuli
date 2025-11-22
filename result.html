@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Результат расчёта — Форма 1</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style1.css') }}">
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <div class="header">
+        <h1>Результат расчёта (Форма 1)</h1>
+        <p class="note">Здесь показано, сколько товаров ожидается успешными и неуспешными</p>
+      </div>
+
+      <div class="result">
+        <div class="result-card">
+          <div class="label">Успешных</div>
+          <div class="num">{{ success_count }}</div>
+        </div>
+
+        <div class="result-card">
+          <div class="label">Неуспешных</div>
+          <div class="num">{{ failure_count }}</div>
+        </div>
+      </div>
+
+      <p class="note">
+        Всего товаров: <strong>{{ total }}</strong> — вероятность успеха: <strong>{{ probability }}</strong>
+      </p>
+
+      <div style="margin-top:16px;">
+        <a href="/" class="button btn-ghost">Назад</a>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
